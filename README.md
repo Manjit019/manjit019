@@ -12,27 +12,6 @@
 
 </div>
 
-<h2 align="center">ABOUT ME </h2>
-
-<div align="center">
-<table>
-<tr>
-<td>
-✦ I'm a <b>Mobile & Full Stack Developer</b> passionate about building scalable, intuitive, and high-performance applications that solve real-world problems.
-<br/><br/>
-✦ I enjoy working across the entire development lifecycle — from crafting polished frontend experiences to designing robust backend architectures, APIs, databases, and mobile applications.
-<br/><br/>
-✦ I value <b>clean architecture, maintainable code, thoughtful UI/UX, and engineering best practices</b>.
-<br/><br/>
-✦ I'm continuously exploring new technologies, refining my skills, and turning ideas into meaningful digital products.
-<br/><br/>
-<div align="center">
-<b>Always curious. Always building. Always evolving. 🚀</b>
-</div>
-</td>
-</tr>
-</table>
-</div>
 
 ## *Tech Stack*
 
